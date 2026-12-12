@@ -1,6 +1,6 @@
 # Launch checklist: from private review to public site
 
-The site is currently in **review mode**: search engines are told not to index it, and the contact form is not yet connected. Work through this list once the client approves the content.
+The site is currently in **review mode** at https://teamdelwii.github.io/animpt-consulting/ : search engines are told not to index it, and the contact form is not yet connected. Work through this list once the client approves the content.
 
 ## 1. Content sign-off (client)
 - [ ] Wording of all five pages approved (Home, About, Services, Research approach, Contact)
@@ -22,7 +22,8 @@ The site is currently in **review mode**: search engines are told not to index i
 ## 4. Put in the final address
 Replace `YOUR-ADDRESS` with the live address, for example `animpt.pages.dev` now or `www.yourdomain.in` later.
 - [ ] `site/sitemap.xml`: all six `<loc>` lines
-- [ ] In each of the six pages, uncomment and fill in the three lines in the `LAUNCH:` comment in the `<head>` (canonical, og:url, og:image). The addresses have no `.html` ending (for example `/about`), because Cloudflare Pages serves pages that way
+- [ ] In each of the six pages, uncomment and fill in the two lines in the `LAUNCH:` comment in the `<head>` (canonical, og:url). The addresses have no `.html` ending (for example `/about`), because Cloudflare Pages serves pages that way
+- [ ] In each of the six pages, change the `og:image` address from `https://teamdelwii.github.io/animpt-consulting/` to the live address (it is the image shown when the link is shared)
 - [ ] `site/index.html` JSON-LD: add `"url": "https://YOUR-ADDRESS/"` (and `"email"`)
 
 ## 5. Publish

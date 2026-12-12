@@ -2,6 +2,21 @@
 
 This is the source code for the ANIMPT Consulting website. The `site/` folder is the website itself: it is the only folder you upload to the host. It is a static site: plain HTML, CSS and a small JavaScript file. There is no build step, no database and no paid service. Any free static host can serve this folder as it is.
 
+## Review link (GitHub Pages)
+
+- Live review address: https://teamdelwii.github.io/animpt-consulting/
+- Source: https://github.com/teamdelwii/animpt-consulting (public, because free GitHub Pages needs a public repository). The `reports/`, `research_notes/` and `preview/` folders stay on this computer only (see `.gitignore`).
+- To update the live site: edit files in `site/`, then run these three commands in this folder. The site updates in about a minute.
+
+```
+git add -A
+git commit -m "Describe the change"
+git push
+```
+
+- `.github/workflows/deploy.yml` publishes the `site/` folder on every push. It also fixes the paths in `404.html` for the `/animpt-consulting/` address.
+- This address is for review on the agency's GitHub account. For the public launch, the plan is still the client's own Cloudflare Pages account (below), or the repository can be transferred to the client's own GitHub account.
+
 ## What's in this folder
 
 ```
