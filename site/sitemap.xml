@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- At launch: replace YOUR-ADDRESS with the live address (for example animpt.pages.dev or the purchased domain). -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://YOUR-ADDRESS/</loc></url>
+  <url><loc>https://YOUR-ADDRESS/about</loc></url>
+  <url><loc>https://YOUR-ADDRESS/services</loc></url>
+  <url><loc>https://YOUR-ADDRESS/approach</loc></url>
+  <url><loc>https://YOUR-ADDRESS/contact</loc></url>
+  <url><loc>https://YOUR-ADDRESS/privacy</loc></url>
+</urlset>

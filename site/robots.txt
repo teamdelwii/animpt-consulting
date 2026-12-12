@@ -1,0 +1,9 @@
+# Search engines may crawl the site. While it is in review, every page carries
+# <meta name="robots" content="noindex, nofollow">, which keeps it out of search results.
+# (Blocking crawling here would stop search engines from seeing that tag.)
+#
+# At public launch, add this line with the real address:
+#   Sitemap: https://YOUR-ADDRESS/sitemap.xml
+
+User-agent: *
+Allow: /
