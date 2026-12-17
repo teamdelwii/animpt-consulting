@@ -56,11 +56,11 @@ Each page is its own file (`site/about.html`, `site/services.html` and so on). C
 - Photos: `about-factory.webp` and `q-1.webp` to `q-6.webp` come from Pexels (pexels.com). The Pexels licence allows free commercial use; no credit is required. To swap a photo, save a new image under the same file name, roughly the same shape (q-cards 4:3, about photo 16:10).
 - Social-share image: `og-image.jpg` (1200 x 630) is what WhatsApp, LinkedIn and others show when the link is shared.
 
-## Add the business email
+## Contact details
 
-1. `site/contact.html`: replace the line marked `<!-- EMAIL: ... -->` and the `<dd>` below it.
-2. `site/privacy.html`: replace each "business email to be added" placeholder, and add the grievance officer name.
-3. Optional: add `"email": "you@yourdomain"` to the JSON-LD block in the `<head>` of `site/index.html`.
+Added on 17 Dec 2026: founder Animesh Shukla, phone +91 70072 88530 and email animeshshukla945@gmail.com. They appear on the contact page, in the founder section on the About page, in the footer icons on every page, in the privacy notice, in the JSON-LD block in `site/index.html`, and in the form message in `assets/js/main.js`. To change the phone or email later, search all files in `site/` for the old value and replace every match.
+
+The privacy notice still needs the grievance officer name ("name to be added").
 
 ## Connect the contact form (free, Web3Forms)
 

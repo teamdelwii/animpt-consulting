@@ -4,15 +4,16 @@ The site is currently in **review mode** at https://teamdelwii.github.io/animpt-
 
 ## 1. Content sign-off (client)
 - [ ] Wording of all five pages approved (Home, About, Services, Research approach, Contact)
-- [ ] Business email supplied
+- [x] Contact details supplied (17 Dec): founder Animesh Shukla, phone +91 70072 88530, email animeshshukla945@gmail.com
 - [ ] Privacy notice reviewed. Confirm the retention period and the grievance contact, and ideally have a lawyer look it over
 - [ ] Business registration type confirmed. If ANIMPT is a registered company, add its legal name, CIN and registered office to the footer of every page (see the `LEGAL:` comment)
-- [ ] Optional additions agreed (see the "Suggested additions" list in the main report): founder profile, confidentiality/NDA line, sectors served, sample report outline
+- [ ] Optional additions agreed (see the "Suggested additions" list in the main report): confidentiality/NDA line, sectors served, sample report outline
 
 ## 2. Email and contact form
-- [ ] `site/contact.html`: replace the `Business email to be added` line with a `mailto:` link (instructions are in the comment above it)
-- [ ] `site/privacy.html`: replace every "business email to be added" and "name to be added" (grievance officer)
-- [ ] Get a Web3Forms access key for the business email and paste it into `site/contact.html` in place of `YOUR_WEB3FORMS_ACCESS_KEY`
+- [x] `site/contact.html`: founder, phone and email added
+- [x] `site/privacy.html`: email added
+- [ ] `site/privacy.html`: replace "name to be added" (grievance officer)
+- [ ] Get a Web3Forms access key for animeshshukla945@gmail.com and paste it into `site/contact.html` in place of `YOUR_WEB3FORMS_ACCESS_KEY`
 - [ ] After going live, send a test enquiry and confirm it arrives (check the spam folder too)
 
 ## 3. Turn off review mode
@@ -24,7 +25,7 @@ Replace `YOUR-ADDRESS` with the live address, for example `animpt.pages.dev` now
 - [ ] `site/sitemap.xml`: all six `<loc>` lines
 - [ ] In each of the six pages, uncomment and fill in the two lines in the `LAUNCH:` comment in the `<head>` (canonical, og:url). The addresses have no `.html` ending (for example `/about`), because Cloudflare Pages serves pages that way
 - [ ] In each of the six pages, change the `og:image` address from `https://teamdelwii.github.io/animpt-consulting/` to the live address (it is the image shown when the link is shared)
-- [ ] `site/index.html` JSON-LD: add `"url": "https://YOUR-ADDRESS/"` (and `"email"`)
+- [ ] `site/index.html` JSON-LD: add `"url": "https://YOUR-ADDRESS/"` (email, phone and founder are already there)
 
 ## 5. Publish
 - [ ] Upload the `site` folder to the Cloudflare Pages project as a production deployment

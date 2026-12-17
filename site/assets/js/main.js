@@ -125,7 +125,7 @@
 
     var key = keyField ? keyField.value.trim() : "";
     if (!key || key.indexOf("YOUR_") === 0) {
-      showStatus("The enquiry form is not connected yet. Please email us directly for now.", "error");
+      showStatus("The enquiry form is not connected yet. Please email animeshshukla945@gmail.com or call +91 70072 88530 for now.", "error");
       return;
     }
 
